@@ -1,4 +1,4 @@
-# ✂️ GDCut [![GitHub Stars](https://img.shields.io/github/stars/a0v0/GDCut.svg?style=social)](https://github.com/a0v0/GDCut/stargazers) [![GitHub Forks](https://img.shields.io/github/forks/a0v0/GDCut.svg?style=social)](https://github.com/a0v0/GDCut/network/members)
+# ✂️ GDCut
 
 GDCut is a 100% free online utility program that lets you generate direct download links for you Google Drive Files
 
@@ -43,7 +43,7 @@ To get started with this project, follow these simple steps:
 
 1. 📥 Clone the repository:
 
-   `git clone https://github.com/a0v0/GDCut.git`
+   `git clone https://github.com/junevm/GDCut.git`
 
 2. 🏗️ Install dependencies:
 
@@ -57,7 +57,7 @@ To get started with this project, follow these simple steps:
 
 1. 🔥 Run below command to run GDCut via docker:
 
-   `docker run -it --rm --init -p 3000:3000 a0v0/gdcut:latest`
+   `docker run -it --rm --init -p 3000:3000 junevm/gdcut:latest`
 
 That's it! You're ready to roll! 🙌
 
